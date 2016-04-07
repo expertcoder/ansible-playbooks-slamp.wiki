@@ -1,5 +1,7 @@
 #SLAMP Server
 
+##NOTE: currently working on improving documentation
+
 SLAMP is a set of ansible playbooks which can easily provision a LAMP server with a common configuration so you can get your new server up and running quickly. The S stands for Symfony, as I often use this repository for Symfony applications, but it works great for any PHP application.
 
 The Ansible Playbook can provision a vagrant/virtual box or any other suitable hosting environment.
@@ -17,10 +19,23 @@ Memcache 1.4
 SSL (If required)
 BasicAuth (If required)
 
+###Features
+
+* Easily setup Git Deployment keys
+* .....
+
+###Advantages of SLAMP
+
+* Deploy a server in minutes with all common tools installed and avoid routine server configuration tasks
+* Deploy a near identical dev, beta (Staging) and production server. Difference between servers can easily be configured.
+* There is a record of the server configuration so you can easily deploy a new server at a later stage or deploy a server to a new hosting company.
+
+ 
 ###How to use this repository
 
 * Fork repository and checkout to a location such as ````/work/{{ my-project }}/slamp````
 * Search the code for ````[[EDIT]]```` and replace them with suitable values
+* Feel free to change anything else in your fork to suit your needs.
 
 ####Running the Ansible Playbook
 
@@ -29,5 +44,6 @@ BasicAuth (If required)
 
 ````
 ansible-playbook -i /work/{{ my-project }}/slamp/ansible/hosts /work/{{ my-project }}/slamp/ansible/all.yml
---extra-vars "root_password=rootpw1 mysql_password=mysqlpw1" --skip-tags "ssl,git2,repo,basic_auth" --limit="{{ansible host name}}"
+--extra-vars "root_password={{ root password }} mysql_password={{ mysql password }}" --skip-tags "ssl,git2,repo,basic_auth" --limit="{{ansible host name}}"
 ````
+"ansible host name" can be either dev, beta or prod
