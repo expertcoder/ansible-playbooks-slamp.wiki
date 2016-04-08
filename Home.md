@@ -8,16 +8,17 @@ The Ansible Playbook can provision a vagrant/virtual box or any other suitable h
 
 ###Server Configuration
 
-CentOs 7.2
-PHP 5.6
-MySQL 5.6
-Apache 2.4
-Git 2
-GD 2.1
-ImageMagic
-Memcache 1.4
-SSL (If required)
-BasicAuth (If required)
+* CentOs 7.2
+* PHP 5.6
+* MySQL 5.6
+* Apache 2.4
+* Git 2
+* GD 2.1
+* ImageMagick (TODO)
+* GhostScript (TODO)
+* Memcache 1.4
+* SSL (If requested)
+* BasicAuth (If requested)
 
 ###Features
 
