@@ -17,6 +17,9 @@ The Ansible Playbook can provision a vagrant/virtual box or any other suitable h
 * ImageMagick (TODO)
 * GhostScript (TODO)
 * Memcache 1.4
+* Composer
+* Phing
+* Xdebug (If requested)
 * SSL (If requested)
 * BasicAuth (If requested)
 
@@ -24,6 +27,11 @@ The Ansible Playbook can provision a vagrant/virtual box or any other suitable h
 
 * Easily setup Git Deployment keys
 * .....
+
+###Symfony Specific Features
+
+* When using Symcore Skeleton Application, the Symfony environment will be set automatically. (need for app_dev.php completely eliminated, and no need to pass they environment when running Symfony console commands)
+* Terminal shortcut "symcon" for running Symfony console commands.
 
 ###Advantages of SLAMP
 
