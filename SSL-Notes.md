@@ -55,7 +55,7 @@ cat www_[[my_domain_name_com]].crt COMODORSADomainValidationSecureServerCA.crt C
 
 ###4. Use Ansible to install Certificate on server
 
-In the ansible playbook, there are files ````certificate.ca-bundle.j2```` and ````certificate.private.key.j2````. For ````certificate.ca-bundle.j2```` you should put the contents of the concatenated file you make just above. For ````certificate.private.key.j2```` you should use the contents of the determined private key from step 2.
+In the ansible playbook, there are files ````certificate.ca-bundle.j2```` and ````certificate.private.key.j2````. For ````certificate.ca-bundle.j2```` you should put the contents of the concatenated file you make just above. For ````certificate.private.key.j2```` you should use the contents of the generated private key from step 2.
 
 You can then run the ansible play book. The SSL portion of the playbook is using the tag "ssl". Read hear on how to take advantage of ansible tags http://docs.ansible.com/ansible/playbooks_tags.html 
 
