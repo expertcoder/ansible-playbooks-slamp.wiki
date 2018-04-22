@@ -1,6 +1,6 @@
-#Setting Up SSL
+# Setting Up SSL
 
-###1. Generate CSR
+### 1. Generate CSR
 
 Generate this on the server that will be serving the SSL site (see also: http://tecadmin.net/simple-steps-to-generate-csr-on-centos/ )
 
@@ -32,7 +32,7 @@ An optional company name []:
 
 You should now have a valid CSR file.
 
-###2. Purchase SSL Cerfiticate with provider
+### 2. Purchase SSL Cerfiticate with provider
 
 * I used www.sslpoint.com to purchase a Comodo SSL Certificate
 * You will need to input the CSR generated into the sslpoint web interface
@@ -40,7 +40,7 @@ You should now have a valid CSR file.
 * I believe a private key will be shown on the screen at this stage. You must save this private key for later (Ansible playbook ````certificate.private.key.j2````)
 * Once everything is verified you should receive an email with a zip containing some .crt files (They should also be available to download from the sslpoint admin interface).
 
-###3. Generate Bundle file (ca-bundle)
+### 3. Generate Bundle file (ca-bundle)
 
 Related Resources:
 
@@ -53,7 +53,7 @@ From the Zip provided by sslpoint, you need to combine a number of files (the or
 cat www_[[my_domain_name_com]].crt COMODORSADomainValidationSecureServerCA.crt COMODORSAAddTrustCA.crt  AddTrustExternalCARoot.crt > certificate.ca-bundle
 ````
 
-###4. Use Ansible to install Certificate on server
+### 4. Use Ansible to install Certificate on server
 
 In the ansible playbook, there are files ````certificate.ca-bundle.j2```` and ````certificate.private.key.j2````. For ````certificate.ca-bundle.j2```` you should put the contents of the concatenated file you make just above. For ````certificate.private.key.j2```` you should use the contents of the generated private key from step 2.
 
