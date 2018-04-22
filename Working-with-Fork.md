@@ -1,4 +1,4 @@
-#Working with a SLAMP fork
+# Working with a SLAMP fork
 
 When you are working on a new project. You would usually create a git fork of this SLAMP project so you can customise SLAMP for the needs of the specific project.
 
@@ -17,7 +17,7 @@ or you can quickly follow these steps
 * commit the merge ````git commit -m "merge changes from original fork"````
 * ````git push````
 
-###Merge changes in fork back to main fork
+### Merge changes in fork back to main fork
 
 If you make changes to a "child" fork and want to put them on the original master fork, you will need to cherry-pick
 
